@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.wrapper {
+    width: 180px;
+    height: 180px;
+    background-color: cornflowerblue;
+    margin: 140px auto;
+    position: relative;
+    animation-name: moveWrapper;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+.wrapper div[class*="box"] {
+    width: 90px;
+    height: 90px;
+    position: absolute;
+    animation-name: borderBox;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    /* transform: rotate(180deg); */
+}
+
+.red {
+    background-color: lightslategray;
+    top: -45px;
+    left: -45px;
+}
+
+.blue {
+    background-color: tomato;
+    top: -45px;
+    right: -45px;
+}
+
+.green {
+    background-color: pink;
+    left: -45px;
+    bottom: -45px;
+}
+
+.yellow {
+    background-color: rgb(170, 209, 18);
+    right: -45px;
+    bottom: -45px;
+}
+
+@keyframes moveWrapper {
+  0.000%{
+
+  }
+  33.333%{
+
+  }
+  66.667%{
+
+  }
+  100.000%{
+
+  }
+}
+
+@keyframes borderBox {
+  from{
+    border-radius: 0;
+  }
+  
+  to{
+    border-bottom-left-radius: 100px;
+    border-top-right-radius: 100px;
+  }
+}
